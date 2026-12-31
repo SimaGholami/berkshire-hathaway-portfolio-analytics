@@ -62,6 +62,10 @@ No separate CSV download or local file path configuration is required.
 - Position activity metrics are calculated at the CUSIP level, while detailed activity is presented at the ticker level.
 - Corporate actions and security identifier changes may appear as position activity without representing actual purchases or sales.
 
+## Licence
+
+The published dashboard is licensed under the [Creative Commons Attribution 4.0 International Licence (CC BY 4.0)](LICENSE), to the extent that the relevant rights are held by the creator.
+
 ## Author
 
 **Sima Gholami**
