@@ -8,7 +8,7 @@ The project demonstrates an end-to-end financial data analytics workflow, from d
 
 ## Dataset
 
-The dashboard uses the Berkshire Hathaway dataset from the [SEC 13F: Super Investors Holdings](https://github.com/SimaGholami/sec-13f-super-investors-holdings) repository.
+The dashboard uses the Berkshire Hathaway dataset from the [SEC 13F: Berkshire & Super Investors 2013–Present](https://github.com/SimaGholami/sec-13f-berkshire-and-super-investors-2013-present) repository.
 
 | Attribute | Details |
 |---|---|
